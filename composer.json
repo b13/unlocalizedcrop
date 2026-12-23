@@ -2,7 +2,12 @@
 	"name": "b13/unlocalizedcrop",
 	"type": "typo3-cms-extension",
 	"description": "Disables cropping for translated records. Cropping of localized records are automatically taken from the original language",
-	"homepage": "https://github.com/b13/unlocalizedcrop",
+	"homepage": "https://b13.com/typo3-extensions/multilingual-typo3?utm_source=packagist&utm_medium=referral&utm_campaign=unlocalizedcrop#unlocalized-crop",
+	"support": {
+		"docs": "https://b13.com/typo3-extensions/multilingual-typo3?utm_source=packagist&utm_medium=referral&utm_campaign=unlocalizedcrop#unlocalized-crop",
+		"source": "https://github.com/b13/unlocalizedcrop",
+		"issues": "https://github.com/b13/unlocalizedcrop/issues"
+	},
 	"license": ["GPL-2.0+"],
 	"require": {
 		"typo3/cms-core": "^8.7.0 || ^9.5.0 || ^10.0.0 || ^11.0 || ^12.0 || ^13 || ^14"
